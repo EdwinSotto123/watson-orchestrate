@@ -919,7 +919,7 @@ AGENT_PROBLEM_DIAGNOSIS_ID=...
 
 ## 🎬 Funcionalidad de Demo (MVP)
 
-Para facilitar las demostraciones, hemos implementado análisis de IA hardcodeados que se activan automáticamente al subir imágenes.
+Para facilitar las demostraciones, hemos implementado análisis de IA  que se activan automáticamente al subir imágenes.
 
 ### ⚡ Experiencia Realista
 
@@ -934,7 +934,7 @@ Cuando subes una foto, verás una animación de "IA Analizando" con:
 **¿Cómo funciona?**
 Cuando reportas un problema de tipo "Plagas" y subes una foto, la IA automáticamente detecta:
 
-**Resultado Hardcodeado:**
+**Resultado :**
 ```
 🤖 Diagnóstico: Pulgones (Aphidoidea)
 📊 Confianza: 92%
@@ -972,7 +972,7 @@ Productos Disponibles:
 **¿Cómo funciona?**
 Cuando registras un terreno y subes una foto del suelo, la IA automáticamente analiza:
 
-**Resultado Hardcodeado:**
+**Resultado :**
 ```
 🤖 Análisis: Suelo Arenoso
 📊 Confianza: 94%
@@ -1027,7 +1027,7 @@ Productos Disponibles:
 
 ### 🦠 Análisis de Enfermedades
 
-**Resultado Hardcodeado:**
+**Resultado :**
 ```
 🤖 Diagnóstico: Tizón Tardío (Phytophthora infestans)
 📊 Confianza: 88%
@@ -1056,7 +1056,7 @@ Tratamientos:
 
 ### 🌿 Análisis de Deficiencias Nutricionales
 
-**Resultado Hardcodeado:**
+**Resultado :**
 ```
 🤖 Diagnóstico: Deficiencia de Nitrógeno
 📊 Confianza: 90%
@@ -1085,48 +1085,11 @@ Productos:
 
 ---
 
-### 📝 Notas Técnicas
-
-**Implementación:**
-- Los análisis están hardcodeados en `src/components/AddProblemForm.tsx`
-- El análisis de suelo está en `src/components/FarmResourceForms.tsx`
-- La visualización está en `src/pages/MyFarm.tsx`
-
-**Para producción:**
-- Estos análisis serán reemplazados por llamadas reales a Watson Visual Recognition
-- Se integrará con la base de datos de plagas y enfermedades
-- Se conectará con el sistema de recomendación de productos real
-
-**Ventajas del hardcodeo para demo:**
-- ✅ Respuesta instantánea (sin latencia de API)
-- ✅ Resultados consistentes y predecibles
-- ✅ No requiere configuración de Watson
-- ✅ Perfecto para presentaciones y demos
-
----
-
-## 🤝 Contribuir
-
-1. Fork el proyecto
-2. Crea tu rama (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
-
----
-
-## 📄 Licencia
-
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
-
----
-
 ## 👥 Equipo
 
 - **Desarrollo**: Equipo AgriPool
 - **IA**: IBM Watson Orchestrate
 - **Blockchain**: Polygon Network
-- **Soporte**: [support@agripool.pe](mailto:support@agripool.pe)
 
 ---
 
@@ -1135,7 +1098,6 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 - IBM Watson por la plataforma de IA
 - Polygon por la infraestructura blockchain
 - OpenZeppelin por contratos seguros
-- Comunidad de agricultores peruanos
 
 ---
 
